@@ -1,0 +1,6 @@
+{
+  "Name": "Generate Offer Letter Dispatcher",
+  "ProjectType": "Process",
+  "Description": "Reads employee details input file and uploads it to queue",
+  "MainFile": "Main.xaml"
+}
